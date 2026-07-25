@@ -18,7 +18,7 @@ A Python utility to convert 64-character hexadecimal private keys into WIF (Wall
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/Bajoel32/NAMA-REPO-ANDA.git](https://github.com/Bajoel32/btc-key-tools.git)
+   git clone [https://github.com/Bajoel32/btc-key-tools.git](https://github.com/Bajoel32/btc-key-tools.git)
    cd btc-key-tools
    
 2. Run the Python script:
