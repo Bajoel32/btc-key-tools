@@ -20,7 +20,7 @@ def base58_encode(b):
         val, mod = divmod(val, base_count)
         encode = alphabet[mod] + encode
     
-    # Tambahkan padding untuk byte nol di depan (leading zeros)
+    # (leading zeros)
     n_pad = 0
     for byte in b:
         if byte == 0:
@@ -32,13 +32,13 @@ def base58_encode(b):
 
 def get_litecoin_address(private_key_hex):
     """
-    Mengubah 64-char hex private key menjadi alamat Litecoin (P2PKH).
+   64-char hex private key (P2PKH).
     """
     # 1. Decode Private Key dari Hex ke Bytes
     try:
         private_key_bytes = binascii.unhexlify(private_key_hex)
     except binascii.Error:
-        return "Error: Private key harus berupa string heksadesimal yang valid."
+        return "Error: Private key must string heksadesimal as valid."
 
     # 2. Dapatkan Public Key menggunakan kurva secp256k1
     sk = ecdsa.SigningKey.from_string(private_key_bytes, curve=ecdsa.SECP256k1)
