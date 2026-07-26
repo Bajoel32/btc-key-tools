@@ -280,10 +280,10 @@ def get_wif(private_key_hex, prefix_byte, compressed=True):
     # 5. Encode ke Base58
     return base58_encode(final_bytes)
 
-# --- Contoh Penggunaan ---
+# --- EXAMPLE USE ---
 if __name__ == "__main__":
-    # Masukkan 64 karakter hex private key Anda di sini
-    # Contoh di bawah adalah key acak untuk demonstrasi
+    # Enter Your 64 karakter hex private key here
+    # Example Key
     my_private_key = "993dc501f5abcf289fb92e3b7041117d0a56eef006407b73a2a3ea2b7ea2a154"
     
     if len(my_private_key) != 64:
